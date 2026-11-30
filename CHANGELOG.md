@@ -8,7 +8,7 @@
 
 ## [1.0.0] - 2026-10-16
 
-> **Bundled with CMS Builder v3.85**
+> **Bundled with CMS Builder v4.0.0**
 
 First release. HtmlSecurityCheck checks rich-text HTML and rejects it if it could run script
 in the page it is printed into. It never rewrites the content. The [README](README.md) says
